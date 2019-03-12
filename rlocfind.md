@@ -4,7 +4,7 @@ Interactive gain selection from the root locus plot of the SISO system SYS. rloc
 
 ***
 
-Parameters:
+**Parameters:**
 
 sys: [transfer function object] transfer function of open loop system
 
@@ -12,7 +12,7 @@ desired_zeta: [float] desired damping coefficient value
 
 kvectin: [array-like] k vector of values for root locus determination, default = None
     
-Returns:
+**Returns:**
 
 K: [float] gain at point clicked on root locus
 

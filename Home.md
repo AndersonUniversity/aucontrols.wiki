@@ -10,7 +10,7 @@ Function listing:
 
 [zetaline](https://github.com/AndersonUniversity/aucontrols/wiki/zetaline)
 
-rlocfind
+[rlocfind](https://github.com/AndersonUniversity/aucontrols/wiki/rlocfind)
 
 pidtune
 

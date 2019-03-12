@@ -9,15 +9,25 @@ Function listing:
 stepinfo
 
 zetaline
+
 rlocfind
+
 pidtune
+
 pidplot
+
 getstepfromtxt
+
 cosd
+
 acosd
+
 sind
+
 asind
+
 tand
+
 atand
 
 ***

@@ -8,7 +8,7 @@ Function listing:
 
 [stepinfo](https://github.com/AndersonUniversity/aucontrols/wiki/stepinfo)
 
-zetaline
+[zetaline](https://github.com/AndersonUniversity/aucontrols/wiki/zetaline)
 
 rlocfind
 

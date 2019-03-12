@@ -1,8 +1,6 @@
 tr, ts, Mp, tp, yss = stepinfo(y_input,t_input,round_in)
 
-Get the second order time response characteristics
-
-Given the time domain response of a system
+Get the second order time response characteristics given the time domain response of a system.
 
 ***
 

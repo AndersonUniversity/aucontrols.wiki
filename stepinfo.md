@@ -27,3 +27,6 @@ yss: [float] steady state y value
 ***
 
 Examples:
+```
+tr, ts, Mp, tp, yss = stepinfo(y,t)
+```

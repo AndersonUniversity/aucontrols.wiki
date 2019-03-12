@@ -4,3 +4,19 @@ This library for Python 3 is intended to augment the existing control library.
 
 Function listing:
 
+***
+
+stepinfo
+zetaline
+rlocfind
+pidtune
+pidplot
+getstepfromtxt
+cosd
+acosd
+sind
+asind
+tand
+atand
+
+***

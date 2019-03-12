@@ -9,12 +9,12 @@ plt.show()
 
 ***
     
-Parameters:
+**Parameters:**
 
 zeta_in: [float] desired zeta (damping) value for the line
 
 minx: [float] minimum x value for drawn line, default = -10.
     
-Returns:
+**Returns:**
 
 [none]

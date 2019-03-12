@@ -6,7 +6,7 @@ Function listing:
 
 ***
 
-stepinfo
+[stepinfo](https://github.com/AndersonUniversity/aucontrols/wiki/stepinfo)
 
 zetaline
 

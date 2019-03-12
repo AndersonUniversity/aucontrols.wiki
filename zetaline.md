@@ -2,9 +2,9 @@
 
 Get a line plotted in the s-plane corresponding to a specific zeta. Creates a plot of the positive and negative zeta line.  You must use plt.show() to display these on an existing root locus plot.  You should use the following syntax:
 ```
-        rlocus(G)
-        zetaline(zeta_in)
-        plt.show()
+rlocus(G)
+zetaline(zeta_in)
+plt.show()
 ```
 
 ***

@@ -1,4 +1,5 @@
 ```zetaline(zeta_in) or zetaline(zeta_in, minx, num_pts)```
+
 Get a line plotted in the s-plane corresponding to a specific zeta. Creates a plot of the positive and negative zeta line.  You must use plt.show() to display these on an existing root locus plot.  You should use the following syntax:
 ```
         rlocus(G)

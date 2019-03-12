@@ -5,7 +5,7 @@ This library for Python 3 is intended to augment the existing control library.
 
 ***
 
-Function listing:
+**Function listing:**
 
 [stepinfo](https://github.com/AndersonUniversity/aucontrols/wiki/stepinfo)
 
@@ -13,7 +13,7 @@ Function listing:
 
 [rlocfind](https://github.com/AndersonUniversity/aucontrols/wiki/rlocfind)
 
-pidtune
+[pidtune](https://github.com/AndersonUniversity/aucontrols/wiki/pidtune)
 
 pidplot
 

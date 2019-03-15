@@ -10,4 +10,4 @@ thetad: [float] theta in degrees
 
 **Returns**
 
-x: [float] cosine in degrees
+x: [float] cosine of theta

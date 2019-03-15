@@ -4,7 +4,7 @@ Person in loop tuning algorithm for PID compensators
 
 ***
      
-**Parameters:**
+**Parameters**
 
 num: [array-like], coefficients of numerator of open loop transfer function
 
@@ -18,7 +18,7 @@ Kd: [float] Derivative gain
 
 desired_settle: [float] Desired settling time, for tuning PID controllers, default = 1.0
     
-**Returns:**
+**Returns**
 
 Kp: [float] Tuned proportional gain
 

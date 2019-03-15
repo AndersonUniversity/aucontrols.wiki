@@ -17,7 +17,7 @@ This library for Python 3 is intended to augment the existing control library.
 
 pidplot
 
-getstepfromtxt
+[getstepfromtxt](https://github.com/AndersonUniversity/aucontrols/wiki/getstepfromtxt)
 
 cosd
 

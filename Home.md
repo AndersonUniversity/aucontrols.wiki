@@ -15,20 +15,20 @@ This library for Python 3 is intended to augment the existing control library.
 
 [pidtune](https://github.com/AndersonUniversity/aucontrols/wiki/pidtune)
 
-pidplot
+[pidplot](https://github.com/AndersonUniversity/aucontrols/wiki/pidplot)
 
 [getstepfromtxt](https://github.com/AndersonUniversity/aucontrols/wiki/getstepfromtxt)
 
-cosd
+[cosd](https://github.com/AndersonUniversity/aucontrols/wiki/cosd)
 
-acosd
+[acosd](https://github.com/AndersonUniversity/aucontrols/wiki/acosd)
 
-sind
+[sind](https://github.com/AndersonUniversity/aucontrols/wiki/sind)
 
-asind
+[asind](https://github.com/AndersonUniversity/aucontrols/wiki/asind)
 
-tand
+[tand](https://github.com/AndersonUniversity/aucontrols/wiki/tand)
 
-atand
+[atand](https://github.com/AndersonUniversity/aucontrols/wiki/atand)
 
 ***

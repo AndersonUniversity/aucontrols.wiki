@@ -4,7 +4,7 @@ Also plots 2% settling lines, and a vertical line at a desired settling time.
 
 ***
 
-*Parameters*
+**Parameters**
 
 num: [array-like], coefficients of numerator of open loop transfer function
 
@@ -18,7 +18,7 @@ Kd: [float] Derivative gain
 
 desired_settle: [float] Desired settling time, for tuning PID controllers, default = 1.0
     
-*Return:*
+**Returns**
 
 y: [array-like] time step response
 
